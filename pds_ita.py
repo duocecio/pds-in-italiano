@@ -581,6 +581,15 @@ def crea_xdelta(vecchio, nuovo, dst):
 LEGGIMI = """PANZER DRAGOON SAGA - TRADUZIONE ITALIANA
 Patch per Sega Saturn, versione europea (PAL), 4 dischi
 
+Patch realizzata da duocecio (mi trovate così su tutti i social).
+
+Non ho avuto l'occasione di testarla a fondo, quindi mi piacerebbe ricevere
+tanti feedback: se trovate errori, scrivetemi o segnalateli qui:
+https://github.com/5z9phgs8v7-cmd/pds-in-italiano/issues
+
+Buon gioco a tutti i miei amichetti italiani che odiano i giochi mainstream
+e vogliono il niche!
+
 COSA SERVE
 - I tuoi 4 dischi PAL in formato BIN/CUE a tracce separate
 - Delta Patcher (Windows, Linux) o un altro programma xdelta
@@ -604,6 +613,7 @@ La patch funziona solo su immagini identiche a queste (SHA-1 della traccia 1):
 {sha}
 
 CREDITI
+Patch e revisione dei testi: duocecio
 Ricerca tecnica: FreakItOut (pds-auf-deutsch) e yaz0r (Azel).
 Traduzione amatoriale e gratuita, non collegata a SEGA. Non distribuire i
 dischi del gioco, originali o tradotti: solo le patch.

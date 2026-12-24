@@ -4,6 +4,10 @@ Traduzione amatoriale in italiano di *Panzer Dragoon Saga* per Sega Saturn, **ve
 
 > **Stato: beta.** I testi sono completi, ma la patch deve ancora essere provata a fondo nel gioco. Se trovi un errore apri una *Issue*, meglio se con una schermata.
 
+**Patch realizzata da duocecio** (mi trovate così su tutti i social).
+
+Non ho avuto l'occasione di testarla a fondo, quindi mi piacerebbe ricevere tanti feedback. Buon gioco a tutti i miei amichetti italiani che odiano i giochi mainstream e vogliono il niche!
+
 ## Cosa è tradotto
 
 - Tutti i sottotitoli dei filmati
@@ -65,6 +69,7 @@ La colonna `max` è la lunghezza massima. I codici come `%c6`, `%a1` e `\n` non 
 
 ## Crediti
 
+- **duocecio**: patch e revisione dei testi
 - [FreakItOut / pds-auf-deutsch](https://github.com/FreakItOut/pds-auf-deutsch): ricerca su formati, font e testi
 - [yaz0r / Azel](https://github.com/yaz0r/Azel): reverse engineering del motore
 - Holy_3051 e SEGASaturno: la traduzione spagnola che ha aperto la strada
@@ -76,4 +81,4 @@ Progetto amatoriale e gratuito, non collegato a SEGA. *Panzer Dragoon Saga* e i 
 
 ---
 
-**English:** Italian fan translation of *Panzer Dragoon Saga* (Sega Saturn, PAL, 4 discs). Get the xdelta patches from **Releases** and apply each one to `(Track 1).bin` of your own disc image. Beta: full text translated, in-game testing still in progress. Made with AI assistance and human review.
+**English:** Italian fan translation of *Panzer Dragoon Saga* (Sega Saturn, PAL, 4 discs). Get the xdelta patches from **Releases** and apply each one to `(Track 1).bin` of your own disc image. Beta: full text translated, in-game testing still in progress. Patch by **duocecio**, made with AI assistance and human review. Feedback welcome!
