@@ -1,0 +1,14 @@
+# dati del gioco: mai nel repository
+*.bin
+*.cue
+*.iso
+*.img
+*.ccd
+*.PRG
+*.CGZ
+# estratti con il testo originale
+testi*.csv
+# le patch vanno nelle Release
+*.xdelta
+PATCH ITA/
+__pycache__/
