@@ -80,7 +80,7 @@ La colonna `max` è la lunghezza massima. I codici come `%c6`, `%a1` e `\n` non 
 - [FreakItOut / pds-auf-deutsch](https://github.com/FreakItOut/pds-auf-deutsch): ricerca su formati, font e testi
 - [yaz0r / Azel](https://github.com/yaz0r/Azel): reverse engineering del motore
 - Holy_3051 e SEGASaturno: la traduzione spagnola che ha aperto la strada
-- Traduzione e strumenti realizzati con l'aiuto di Claude (IA), con revisione umana dei testi
+- Traduzione e strumenti realizzati con Claude (IA). I testi sono stati poi rivisti da una seconda istanza di Claude, che aveva come riferimento un documento di circa 50 pagine sul gioco
 
 ## Note legali
 
@@ -88,4 +88,4 @@ Progetto amatoriale e gratuito, non collegato a SEGA. *Panzer Dragoon Saga* e i 
 
 ---
 
-**English:** Italian fan translation of *Panzer Dragoon Saga* (Sega Saturn, PAL, 4 discs). Get the xdelta patches from **Releases** and apply each one to `(Track 1).bin` of your own disc image. Beta: full text translated, in-game testing still in progress. Patch by **duocecio**, made with AI assistance and human review. Feedback welcome!
+**English:** Italian fan translation of *Panzer Dragoon Saga* (Sega Saturn, PAL, 4 discs). Get the xdelta patches from **Releases** and apply each one to `(Track 1).bin` of your own disc image. Beta: full text translated, in-game testing still in progress. Patch by **duocecio**, made with AI (Claude): one instance translated, a second one reviewed the text against a ~50-page document about the game. Feedback welcome!

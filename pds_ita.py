@@ -618,7 +618,7 @@ Ricerca tecnica: FreakItOut (pds-auf-deutsch) e yaz0r (Azel).
 Traduzione amatoriale e gratuita, non collegata a SEGA. Non distribuire i
 dischi del gioco, originali o tradotti: solo le patch.
 
-Traduzione effettuata con l'aiuto dell'IA, testi rivisti a mano.
+Traduzione e revisione dei testi effettuate con l'aiuto dell'IA (Claude).
 """
 
 
