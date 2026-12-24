@@ -2,11 +2,18 @@
 
 Traduzione amatoriale in italiano di *Panzer Dragoon Saga* per Sega Saturn, **versione europea (PAL), 4 dischi**.
 
-> **Stato: beta.** I testi sono completi, ma la patch deve ancora essere provata a fondo nel gioco. Se trovi un errore apri una *Issue*, meglio se con una schermata.
+> **Stato: beta.** I testi sono completi e il gioco parte in italiano (provato su Yaba Sanshiro 2), ma la patch non è ancora stata provata fino alla fine. Se trovi un errore apri una *Issue*, meglio se con una schermata.
 
 **Patch realizzata da duocecio** (mi trovate così su tutti i social).
 
 Non ho avuto l'occasione di testarla a fondo, quindi mi piacerebbe ricevere tanti feedback. Buon gioco a tutti i miei amichetti italiani che odiano i giochi mainstream e vogliono il niche!
+
+## Schermate
+
+| | | |
+|---|---|---|
+| ![Non vuoi saperlo?](immagini/01-non-vuoi-saperlo.png) | ![No davvero.](immagini/02-no-davvero.png) | ![So per esperienza](immagini/03-so-per-esperienza.png) |
+| ![che meno sai dell'Impero,](immagini/04-meno-sai-dell-impero.png) | ![meglio stai.](immagini/05-meglio-stai.png) | ![Però c'è qualcosa che non va.](immagini/06-pero-c-e-qualcosa.png) |
 
 ## Cosa è tradotto
 
